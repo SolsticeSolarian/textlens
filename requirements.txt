@@ -1,0 +1,15 @@
+streamlit>=1.40.0
+natasha>=1.6.0
+pymorphy3>=2.0.0
+spacy>=3.7.0
+en-core-web-sm @ https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl
+plotly>=5.18.0
+wordcloud>=1.9.3
+kaleido>=1.0.0
+pandas>=2.1.0
+openpyxl>=3.1.0
+Pillow>=10.0.0
+matplotlib>=3.8.0
+sentence-transformers>=2.7.0
+simalign>=0.4
+scikit-learn>=1.3.0

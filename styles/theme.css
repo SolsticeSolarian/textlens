@@ -1,0 +1,174 @@
+/* ── Base ── */
+html, body, [data-testid="stAppViewContainer"] {
+    background-color: #FAFAF8 !important;
+    font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+
+/* ── Main container ── */
+[data-testid="stMain"] > div {
+    padding-top: 1.5rem;
+}
+
+/* ── Glass card ── */
+.glass-card {
+    background: rgba(255, 255, 255, 0.65);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 16px;
+    padding: 1.5rem 2rem;
+    box-shadow: 0 8px 32px rgba(244, 99, 30, 0.08);
+    margin-bottom: 1.25rem;
+}
+
+/* ── Metric card ── */
+.metric-card {
+    background: rgba(255, 255, 255, 0.75);
+    border: 1px solid rgba(244, 99, 30, 0.15);
+    border-radius: 12px;
+    padding: 1rem 1.25rem;
+    text-align: center;
+    box-shadow: 0 4px 16px rgba(244, 99, 30, 0.06);
+}
+.metric-card .value {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #F4631E;
+    line-height: 1.1;
+}
+.metric-card .label {
+    font-size: 0.78rem;
+    color: #6B6B6B;
+    margin-top: 0.25rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+
+/* ── Tabs ── */
+[data-testid="stTabs"] button {
+    border-radius: 8px 8px 0 0 !important;
+    font-weight: 500;
+}
+[data-testid="stTabs"] button[aria-selected="true"] {
+    color: #F4631E !important;
+    border-bottom-color: #F4631E !important;
+}
+
+/* ── Buttons ── */
+[data-testid="stButton"] > button {
+    background: linear-gradient(135deg, #F4631E 0%, #FFB347 100%) !important;
+    color: white !important;
+    border: none !important;
+    border-radius: 10px !important;
+    font-weight: 600 !important;
+    padding: 0.5rem 1.5rem !important;
+    box-shadow: 0 4px 14px rgba(244, 99, 30, 0.3) !important;
+    transition: all 0.2s ease !important;
+}
+[data-testid="stButton"] > button:hover {
+    transform: translateY(-1px) !important;
+    box-shadow: 0 6px 20px rgba(244, 99, 30, 0.4) !important;
+}
+
+/* ── Download buttons ── */
+[data-testid="stDownloadButton"] > button {
+    background: rgba(244, 99, 30, 0.08) !important;
+    color: #F4631E !important;
+    border: 1px solid rgba(244, 99, 30, 0.3) !important;
+    border-radius: 8px !important;
+    font-weight: 500 !important;
+}
+[data-testid="stDownloadButton"] > button:hover {
+    background: rgba(244, 99, 30, 0.15) !important;
+}
+
+/* ── Sidebar ── */
+[data-testid="stSidebar"] {
+    background: rgba(250, 250, 248, 0.9) !important;
+    border-right: 1px solid rgba(244, 99, 30, 0.1) !important;
+}
+[data-testid="stSidebar"] [data-testid="stMarkdown"] h2 {
+    color: #F4631E;
+    font-size: 1rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+}
+
+/* ── Section headers ── */
+.section-title {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #F4631E;
+    margin-bottom: 0.75rem;
+    padding-bottom: 0.4rem;
+    border-bottom: 2px solid rgba(244, 99, 30, 0.2);
+}
+
+/* ── KWIC highlight ── */
+.kwic-match {
+    background: linear-gradient(135deg, #F4631E20, #FFB34730);
+    border-radius: 3px;
+    padding: 0 2px;
+    font-weight: 700;
+    color: #C84B10;
+}
+.kwic-context {
+    font-family: "JetBrains Mono", "Fira Code", monospace;
+    font-size: 0.88rem;
+    line-height: 1.7;
+    padding: 0.5rem 0.75rem;
+    background: rgba(255,255,255,0.5);
+    border-left: 3px solid #F4631E;
+    border-radius: 0 6px 6px 0;
+    margin-bottom: 0.4rem;
+}
+
+/* ── Diff view ── */
+.diff-original {
+    background: rgba(244, 99, 30, 0.05);
+    border-left: 3px solid #FFB347;
+    padding: 1rem;
+    border-radius: 0 8px 8px 0;
+    font-size: 0.9rem;
+    line-height: 1.7;
+    white-space: pre-wrap;
+}
+.diff-clean {
+    background: rgba(34, 197, 94, 0.05);
+    border-left: 3px solid #22c55e;
+    padding: 1rem;
+    border-radius: 0 8px 8px 0;
+    font-size: 0.9rem;
+    line-height: 1.7;
+    white-space: pre-wrap;
+}
+
+/* ── App title ── */
+.app-title {
+    display: inline-block;      /* prevents gradient-clip from cutting left edge */
+    padding: 0 4px 2px 3px;
+    font-size: 2rem;
+    font-weight: 800;
+    background: linear-gradient(135deg, #F4631E 0%, #FFB347 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 0.15rem;
+    line-height: 1.2;
+}
+.app-subtitle {
+    color: #888;
+    font-size: 0.95rem;
+    margin-bottom: 1.5rem;
+}
+
+/* ── Scrollable table wrapper ── */
+.table-scroll {
+    max-height: 380px;
+    overflow-y: auto;
+    border-radius: 8px;
+}
+
+/* ── Hide Streamlit watermark ── */
+#MainMenu, footer { visibility: hidden; }

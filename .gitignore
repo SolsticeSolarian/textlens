@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+.venv/
+venv/
+
+# OS / editor junk
+.DS_Store
+*.log
+~$*
+*.tmp
+
+# Отчёты по практике (хранятся локально, в репозиторий не идут)
+Отчет/
+*.docx
+
+# Кеши моделей / тяжёлые артефакты
+.cache/
+models/
